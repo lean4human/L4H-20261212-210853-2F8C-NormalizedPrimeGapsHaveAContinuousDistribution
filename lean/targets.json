@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210853-2F8C-NormalizedPrimeGapsHaveAContinuousDistribution",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every real threshold $c\\ge 0$, does the natural density\n$$\nf(c)=\\lim_{N\\to\\infty}\\frac{1}{N}\\#\\left\\{n\\in\\mathbb{N}:2\\le n\\le N,\\ \\frac{p_{n+1}-p_n}{\\log n}<c\\right\\}\n$$\nexist and define a continuous function on $[0,\\infty)$ with $f(0)=0$ and $\\lim_{c\\to\\infty}f(c)=1$?",
+          "title": "Erdős’s conjecture on the continuous distribution of normalized prime gaps",
+          "value": "The target asks whether normalized gaps have a continuous limiting distribution across the full range of real thresholds. It fixes the exact counting convention and both boundary values for a proof or disproof."
+        },
+        "zh": {
+          "statement": "对每个实数阈值 $c\\ge 0$，自然密度\n$$\nf(c)=\\lim_{N\\to\\infty}\\frac{1}{N}\\#\\left\\{n\\in\\mathbb{N}:2\\le n\\le N,\\ \\frac{p_{n+1}-p_n}{\\log n}<c\\right\\}\n$$\n是否都存在，并在 $[0,\\infty)$ 上定义一个满足 $f(0)=0$ 且 $\\lim_{c\\to\\infty}f(c)=1$ 的连续函数？",
+          "title": "埃尔德什关于归一化素数间隔连续分布的猜想",
+          "value": "这个目标检验归一化素数间隔在全部非负实数阈值上是否有连续的极限分布，并明确固定计数约定与两个边界值，供证明或否证使用。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "1955 Varenna proceedings, pp. 2–3, the paragraph immediately after equation (4).",
+        "path": "README.md",
+        "prior_credit": "Paul Erdős stated the conjecture in 1955 and restated its density assertion in 1961. Patrick X. Gallagher obtained the exponential prime-gap law under a uniform Hardy–Littlewood prime-tuples hypothesis. The Formal Conjectures contributors formalized the existence and continuity assertion as an open statement.",
+        "revision": "f5a3e606e4c32990f613e63b0231d2c57bf6ecb4",
+        "sha256": "c363e5f4d237573e96f6a19b70448be4d09fbcc36ed7582325d13b951b24aa92"
+      },
+      "state": "preparing",
+      "target_digest": "1d62e20b9df9a8294f0b30407cfff45fa6a85f77bc7271f5a69a568f8f6b83b6"
+    }
+  }
 }
