@@ -31,8 +31,8 @@
         "locator": "1955 Varenna proceedings, pp. 2–3, the paragraph immediately after equation (4).",
         "path": "README.md",
         "prior_credit": "Paul Erdős stated the conjecture in 1955 and restated its density assertion in 1961. Patrick X. Gallagher obtained the exponential prime-gap law under a uniform Hardy–Littlewood prime-tuples hypothesis. The Formal Conjectures contributors formalized the existence and continuity assertion as an open statement.",
-        "revision": "f5a3e606e4c32990f613e63b0231d2c57bf6ecb4",
-        "sha256": "c363e5f4d237573e96f6a19b70448be4d09fbcc36ed7582325d13b951b24aa92"
+        "revision": "e99d61a0ba63d59ccc4565ed733f914ede84af8a",
+        "sha256": "1f3778b9e0d1b593ceb65b84fdf6be828296d0a9e9cc83a05f34089a22dc1d42"
       },
       "state": "preparing",
       "target_digest": "1d62e20b9df9a8294f0b30407cfff45fa6a85f77bc7271f5a69a568f8f6b83b6"
