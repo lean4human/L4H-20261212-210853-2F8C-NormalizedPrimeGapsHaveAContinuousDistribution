@@ -24,6 +24,30 @@
           "value": "这个目标检验归一化素数间隔在全部非负实数阈值上是否有连续的极限分布，并明确固定计数约定与两个边界值，供证明或否证使用。"
         }
       },
+      "review": {
+        "boundary_cases": "在 n=2 样本首次有定义，有限起点对自然密度无影响。N=0 或 1 不影响 N→∞。c=0 的计数为空，连续性在该点取右侧。c→+∞ 由实数的 atTop 表达。",
+        "correspondence": {
+          "conclusion": "对每个这样的 c 存在索引自然密度。所有极限由同一个 f 给出，f 在闭半轴上连续，且 f(0)=0、f(c)→1（c→+∞）。",
+          "correspondence": "双语题面及定义与 revision 3 管理内容相同，目标正文与管理 Lean 输入相同。KaTeX 0.19.1 在严格模式渲染两语各 5 处题面公式和 6 处定义公式，共 22 处，生成 HTML 与 MathML。逐式核对 p 的 n+1 与 n 下标、log n、2≤n≤N、严格小于、闭半轴和两个端点。冻结 README 的 SHA-256 为 1f3778b9e0d1b593ceb65b84fdf6be828296d0a9e9cc83a05f34089a22dc1d42，Target.lean 的 SHA-256 为 1d62e20b9df9a8294f0b30407cfff45fa6a85f77bc7271f5a69a568f8f6b83b6。",
+          "definitions": "pₙ 是从 1 开始编号的素数，dₙ 是相邻素数差，log 是自然对数。测试样本是 2≤n≤N 的素数索引，计数除以 N 后令 N 趋于正无穷。",
+          "hypotheses": "目标是闭合命题。c 为任意固定的非负实数，n≥2 保证对数为正。原题命题本身无素数多元组猜想等前提。",
+          "reviewer": "site-review-abwZA0PQCoAu7a3K2nrVEZItG1taOXM6kh9GSKGHEvw",
+          "scope": "仅核对 E234 的连续极限分布子问。1955 年紧接其后的素数连乘积既约剩余系间隔另起一问。原文后文及 1961 年第 222 页所提的归一化间隔极限点稠密性另见 E5，相邻间隔比值也是另一问。https://users.renyi.hu/~p_erdos/1955-12.pdf#page=2 https://users.renyi.hu/~p_erdos/1961-22.pdf#page=2 https://www.erdosproblems.com/5",
+          "source_statement": "Paul Erdős，《Some Problems on the Distribution of Prime Numbers》，1955 年 Varenna 会议讲稿印本。第 1 页末定义 dₙ=pₙ₊₁−pₙ。第 2 页式（4）后末行至第 3 页首从 “Another conjecture” 起，要求对每个 c≥0，dₙ/log n<c 的索引密度存在且随 c 连续，并满足 f(0)=0 和 f(∞)=1。https://users.renyi.hu/~p_erdos/1955-12.pdf#page=2"
+        },
+        "dependencies": "冻结目标直接 import Mathlib。静态检查了 Nat.nth 的零基枚举、Real.log、局部有限初始区间的 Set.ncard、ContinuousOn、Filter.Tendsto 和相关定义。上游 Formal Conjectures 固定声明用零基 primeGap 和 Set.HasDensity 记录存在性及连续性，证明体为 sorry。上游的索引平移及 log(n+1)/log n→1 可由连续分布处的阈值夹逼处理。本站显式写出 1955 年端点。未运行本机 Lean 或 Lake。https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/ErdosProblems/234.lean#L33-L40",
+        "domains": "n,N 是自然数，素数值是自然数，素数差、归一化间隔、密度及阈值用实数。n=0 和 n=1 排除于样本，f 的非负实数部分确定所求分布。",
+        "evidence": {
+          "audit_sha256": "4475afdda80124b588076f4bec520e700e09b02e37eadad40a92c174cd63c20a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7b8b77fdbc15dee1940663b6d2e4e797b10791a6ad3db00c80e7261fd8355d9b"
+        },
+        "nonvacuity": "素数无限，样本索引无界，计数可随阈值变化。密度极限若存在就唯一并随 c 非减，取值介于 0 与 1。命题的证明或否证直接回答该精确子问。",
+        "preparer": "site-publication-e99d61a0ba63d59ccc4565ed733f914ede84af8a",
+        "reviewer": "site-review-abwZA0PQCoAu7a3K2nrVEZItG1taOXM6kh9GSKGHEvw",
+        "source_sha256": "1f3778b9e0d1b593ceb65b84fdf6be828296d0a9e9cc83a05f34089a22dc1d42",
+        "target_digest": "1d62e20b9df9a8294f0b30407cfff45fa6a85f77bc7271f5a69a568f8f6b83b6"
+      },
       "source": {
         "authors": [
           "Paul Erdős"
@@ -34,7 +58,7 @@
         "revision": "e99d61a0ba63d59ccc4565ed733f914ede84af8a",
         "sha256": "1f3778b9e0d1b593ceb65b84fdf6be828296d0a9e9cc83a05f34089a22dc1d42"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1d62e20b9df9a8294f0b30407cfff45fa6a85f77bc7271f5a69a568f8f6b83b6"
     }
   }
